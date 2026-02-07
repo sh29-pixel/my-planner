@@ -1,0 +1,424 @@
+:root{
+  --beige:#f5efe6;
+  --light-beige:#fbf8f3;
+  --brown:#7a5c3e;
+  --dark-brown:#5a4028;
+  --green:#cfe8d5;
+  --red:#f4c7c3;
+}
+
+*{
+  box-sizing:border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body{
+  margin:0;
+  background:var(--beige);
+  color:var(--dark-brown);
+  direction: rtl;
+}
+
+header{
+  position:sticky;
+  top:0;
+  background:var(--brown);
+  color:white;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:10;
+}
+
+header h1{
+  margin:0;
+  font-size:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 8px;
+  font-weight:500;
+}
+
+nav a:hover{
+  text-decoration:underline;
+}
+
+.lang-btn{
+  background:var(--light-beige);
+  border:none;
+  padding:6px 10px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.container{
+  padding:20px;
+}
+
+.card{
+  background:var(--light-beige);
+  border-radius:12px;
+  padding:15px;
+  margin-bottom:15px;
+  box-shadow:0 4px 8px rgba(0,0,0,.08);
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+button{
+  background:var(--brown);
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:.9;
+}
+
+input, textarea{
+  width:100%;
+  padding:8px;
+  margin:6px 0;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.task{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px;
+  border-radius:8px;
+  margin-bottom:8px;
+}
+
+.task.done{
+  background:var(--green);
+}
+
+.task.expired{
+  background:var(--red);
+}
+
+.task-actions button{
+  margin-inline-start:5px;
+}
+
+.calendar{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:8px;
+}
+
+.day{
+  background:var(--light-beige);
+  padding:10px;
+  border-radius:8px;
+  min-height:70px;
+  text-align:center;
+}
+
+.day.past.done{
+  background:var(--green);
+}
+
+.day.past.missed{
+  background:var(--red);
+}
+
+.center{
+  text-align:center;
+}
+
+img.hero{
+  max-width:300px;
+  display:block;
+  margin:20px auto;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day {
+  background: #f5efe6;
+  border-radius: 10px;
+  padding: 8px;
+  min-height: 100px;
+}
+
+.day strong {
+  color: #6b4f3b;
+}
+
+.today {
+  border: 2px solid #6b4f3b;
+}
+
+.event {
+  background: #d6c3a5;
+  margin-top: 5px;
+  padding: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.event.done {
+  background: #b8d8c2;
+}
+
+.event.expired {
+  background: #e8b4b4;
+}
+
+.empty {
+  background: transparent;
+}
+.lang-btn {
+  background-color: #e8dccb; /* بيج */
+  color: #6b4f2d;           /* بني (لون الكتابة) */
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.lang-btn:hover {
+  background-color: #dccbb3;
+}
+/* تحسين الجوال */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .calendar {
+    grid-template-columns: repeat(7, 1fr);
+    font-size: 12px;
+  }
+
+  .lang-btn {
+    margin-top: 10px;
+  }
+}
+.login-btn {
+  background: #c8a97e; /* نفس ألوان الموقع */
+  color: brown;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-btn:hover {
+  opacity: 0.85;
+}
+.login-btn {
+  background: #c8a97e; /* نفس ألوان الموقع */
+  color: brown;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-btn:hover {
+  opacity: 0.85;
+}
+/* توسيط صفحات تسجيل الدخول وإنشاء الحساب */
+.container.center {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  width: 100%;
+  max-width: 900px;   /* كبرنا المربع */
+  padding: 90px;
+}
+.card input,
+.card button {
+  width: 100%;
+  display: block;
+  margin-bottom: 12px;
+}
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+<main class="container center">
+.signup-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* خلي كلمة المرور تاخذ سطر كامل */
+.signup-grid input[type="password"] {
+  grid-column: span 2;
+}
+.app-title {
+  font-size: 58px;
+  margin-top: 20px;
+  color: #6b4f3f; /* نفس لون الموقع */
+}
+
+/* ===== HEADER ===== */
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #7a5a3a;
+  padding: 15px 25px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.login-btn {
+  background: #e7c9a9;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  z-index: 10; /* هذا يخليه ينضغط */
+}
+
+/* ===== HOME CONTENT ===== */
+.home-content {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.home-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.hero {
+  width: 220px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.welcome-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.desc-text {
+  font-size: 15px;
+  color: #555;
+}
+header {
+  background: #7a5a3a;
+  padding: 15px 30px;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-btn {
+  margin-right: auto; /* يخليه أقصى اليمين */
+}
+.hero-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.site-title {
+  font-size: 48px;
+  margin-bottom: 25px;
+  color: #5a3e2b;
+}
+
+.hero-img {
+  width: 280px;
+  margin-bottom: 25px;
+}
+
+.welcome-text {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.desc-text {
+  font-size: 16px;
+  color: #444;
+}
+.overdue {
+  background-color: #ffe5e5;
+  border: 2px solid red;
+  color: red;
+}
+
+/* المهام أو المواعيد المنتهية */
+.expired {
+  background-color: #ffe5e5;
+  border: 2px solid red;
+  color: #a00000;
+}
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}

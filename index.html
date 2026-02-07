@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="title">منظّم مهامي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+ 
+  <nav>
+
+    <a href="index.html" data-key="nav_home">الرئيسية</a>
+    <a href="tasks.html" data-key="nav_tasks">المهام</a>
+    <a href="appointments.html" data-key="nav_appointments">المواعيد</a>
+    <a href="about.html" data-key="nav_about">عنّا</a>
+    <a href="profile.html" data-key="nav_profile">حسابي</a>
+
+<button id="logoutBtn" onclick="logout()" data-key="logout" style="display:none;">
+  تسجيل خروج
+
+<button id="loginBtn" class="login-btn"
+onclick="location.href='login.html' data-key">
+  تسجيل الدخول
+</button>
+</button>
+
+<button class="lang-btn" onclick="toggleLang()">AR / EN</button>
+  </nav>
+</header>
+
+<section class="hero-section">
+ <h1 class="site-title" data-key="title">منظّم مهامي</h1>
+<img src="note.png" class="hero-img" alt="منظم المهام">
+
+<h2 class="welcome-text" data-key="welcome">
+  مرحبًا بك في منظّم مهامك
+</h2>
+
+<p class="desc-text" data-key="desc">
+  نظّم مهامك ومواعيدك بسهولة وتابع إنجازاتك يومًا بيوم.
+</p>
+
+</section>
+
+<!-- ربط ملف الترجمة -->
+<script src="script.js"></script>
+<script src="auth.js"></script>
+<script>
+  checkAuth();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>منظّم مهامي</h1>
+</header>
+
+<main class="container center">
+  <h2>تسجيل الدخول</h2>
+
+  <!-- الحساب المحفوظ -->
+  <div id="savedAccount" style="display:none; margin-bottom:15px;">
+    <p>يوجد حساب محفوظ على هذا الجهاز:</p>
+    <button onclick="quickLogin()" id="savedUserBtn"></button>
+  </div>
+
+  <input type="email" id="loginEmail" placeholder="البريد الإلكتروني">
+  <input type="password" id="loginPassword" placeholder="كلمة المرور">
+
+  <button onclick="login()">تسجيل الدخول</button>
+
+  <p>
+    ليس لديك حساب؟
+    <a href="signup.html">إنشاء حساب</a>
+  </p>
+</main>
+
+<script src="script.js"></script>
+
+<script>
+const savedUser = JSON.parse(localStorage.getItem("user"));
+
+if (savedUser) {
+  document.getElementById("savedAccount").style.display = "block";
+  document.getElementById("savedUserBtn").textContent =
+    savedUser.name + " (" + savedUser.email + ")";
+}
+
+function quickLogin() {
+  localStorage.setItem("loggedIn", "true");
+  window.location.href = "index.html";
+}
+
+function login() {
+  const email = loginEmail.value;
+  const password = loginPassword.value;
+
+  const user = JSON.parse(localStorage.getItem("user"));
+
+  if (user && user.email === email && user.password === password) {
+    localStorage.setItem("loggedIn", "true");
+    window.location.href = "index.html";
+  } else {
+    alert("بيانات الدخول غير صحيحة");
+  }
+}
+</script>
+<script src="script.js"></script>
+<script src="auth.js"></script>
+<script>
+checkAuth();
+</script>
+
+</body>
+</html>

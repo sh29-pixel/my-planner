@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="about">عن التطبيق</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 data-key="about">عن التطبيق</h1>
+  <nav>
+    <a href="index.html" data-key="nav_home">الرئيسية</a>
+    <a href="tasks.html" data-key="nav_tasks">المهام</a>
+    <a href="appointments.html" data-key="nav_appointments">المواعيد</a>
+    <a href="about.html" data-key="nav_about">عنّا</a>
+    <button class="lang-btn" onclick="toggleLang()">AR / EN</button>
+  </nav>
+</header>
+
+<main class="container">
+
+  <div class="card">
+    <h2 data-key="aboutTitle">ما هو هذا التطبيق؟</h2>
+    <p data-key="aboutDesc">
+      هذا التطبيق يساعدك على تنظيم مهامك اليومية ومواعيدك الشهرية بطريقة بسيطة وواضحة،
+      بحيث تقدر تتابع كل شيء في مكان واحد بدون تعقيد.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 data-key="featuresTitle">ماذا يقدّم لك؟</h2>
+    <ul data-key="featureList></ul>
+  <li data-key="f1">📌 إضافة مهام مع وقت وتاريخ</li>
+  <li data-key="f2">🔔 إشعارات للتنبيه بالمهام</li>
+  <li data-key="f3">📅 تقويم شهري للمواعيد</li>
+  <li data-key="f4">💾 حفظ تلقائي للبيانات</li>
+  <li data-key="f5">🌍 دعم اللغة العربية والإنجليزية</li>
+</ul>
+
+  </div>
+
+  <div class="card">
+    <h2 data-key="privacyTitle">الخصوصية</h2>
+    <p data-key="privacyDesc">
+      جميع بياناتك محفوظة على جهازك فقط، ولا يتم إرسال أي معلومات إلى الإنترنت.
+      يمكنك استخدام التطبيق وأنت مطمئن تمامًا.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 data-key="helpTitle">نصائح للاستخدام</h2>
+    <ul data-key="helpList></ul>
+  <li data-key="h1">احرص على تفعيل الإشعارات عند الطلب</li>
+  <li data-key="h2">راجع مهامك يوميًا</li>
+  <li data-key="h3">حدّث مواعيدك أولًا بأول</li>
+</ul>
+
+  </div>
+
+</main>
+
+<!-- سكربت الترجمة العام -->
+<script src="script.js"></script>
+
+<!-- يطبق اللغة المحفوظة أول ما تفتح الصفحة -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  applyLang();
+});
+</script>
+
+</body>
+</html>
+
